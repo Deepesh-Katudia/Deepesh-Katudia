@@ -1,152 +1,109 @@
-<!-- Profile Header -->
-<h1 align="center">Hi, I'm Deepesh Katudia 👋</h1>
-
-<p align="center">
-  <b>Full-Stack Software Engineer</b> · Building AI-driven applications where AI is load-bearing, not decorative
+<p>
+<a href="https://github.com/Deepesh-Katudia/DevSentinel"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/banner-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/banner.svg" width="100%" align="top" alt="Deepesh Katudia. Founder, DevSentinel. AI-powered developer reliability platform."></picture></a>
+<a href="https://portfolio-website-three-kappa-36.vercel.app/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/intro-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/intro.svg" width="100%" align="top" alt="AI Engineer shipping production LLM systems in Python: RAG, multi-agent workflows, fine-tuning, and evaluation that measures accuracy, latency and cost."></picture></a>
+<a href="mailto:deepeshkatudia6201@gmail.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left.svg" width="6%" align="top" alt=""></picture></a><a href="mailto:deepeshkatudia6201@gmail.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-email-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-email-1.svg" width="24%" align="top" alt="Email"></picture></a><a href="https://www.linkedin.com/in/deepeshkatudia"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-linkedin-2-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-linkedin-2.svg" width="24%" align="top" alt="LinkedIn"></picture></a><a href="https://portfolio-website-three-kappa-36.vercel.app/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-portfolio-3-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-portfolio-3.svg" width="24%" align="top" alt="Portfolio"></picture></a><a href="https://portfolio-website-three-kappa-36.vercel.app/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-3-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-3.svg" width="22%" align="top" alt=""></picture></a>
+<a href="https://github.com/Deepesh-Katudia/DevSentinel"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/devsentinel-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/devsentinel.svg" width="100%" align="top" alt="DevSentinel: An AI-powered developer reliability platform that reviews pull requests before they ship and triages incidents after they do. Pipeline: GitHub event (pull request opened or updated), then FastAPI worker (HMAC-verified webhook), then Claude (review as structured JSON), then Confidence gate (low confidence goes to a person), then Result (0–100 score and comments on the PR)."></picture></a>
+<a href="https://github.com/Deepesh-Katudia/DevSentinel"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left.svg" width="6%" align="top" alt=""></picture></a><a href="https://github.com/Deepesh-Katudia/DevSentinel"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1.svg" width="24%" align="top" alt="View code"></picture></a><a href="https://github.com/Deepesh-Katudia/DevSentinel"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1.svg" width="70%" align="top" alt=""></picture></a>
+<a href="https://github.com/Deepesh-Katudia/ProxyLens"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/proxylens-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/proxylens.svg" width="100%" align="top" alt="ProxyLens: An AI proxy-voting analyst for Indian shareholder meetings. It reads a notice, checks every resolution against SEBI LODR and the Companies Act 2013, and recommends a vote with cited clauses. Pipeline: Notice PDF (AGM or EGM resolutions), then Extract (fine-tuned Qwen2.5-3B), then Retrieve (SEBI LODR and Companies Act), then Rule check (11 deterministic checks), then Reason (quoted, verified citations), then Recommend (for, against, abstain or review)."></picture></a>
+<a href="https://github.com/Deepesh-Katudia/ProxyLens"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left.svg" width="6%" align="top" alt=""></picture></a><a href="https://github.com/Deepesh-Katudia/ProxyLens"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1.svg" width="24%" align="top" alt="View code"></picture></a><a href="https://proxylens-web-elb4bxee6q-uk.a.run.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-live-demo-2-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-live-demo-2.svg" width="24%" align="top" alt="Live demo"></picture></a><a href="https://proxylens-web-elb4bxee6q-uk.a.run.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-2-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-2.svg" width="46%" align="top" alt=""></picture></a>
+<a href="https://www.linkedin.com/in/deepeshkatudia"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/about-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/about.svg" width="100%" align="top" alt="About me: Founder of DevSentinel, and most recently Software Developer at Superstars (Aug 2025 to May 2026). MS in Computer Science, Pace University (Sep 2024 to May 2026, GPA 3.7). AWS Certified Cloud Practitioner (CLF-C02), with two IEEE-published research papers. I work spec-first with Claude Code and Cursor. I talk to my code like it can hear me, and sometimes, it actually listens."></picture></a>
+<a href="https://portfolio-website-three-kappa-36.vercel.app/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/skills-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/skills.svg" width="100%" align="top" alt="Tech stack. AI and agents: Claude, OpenAI, Gemini, LangGraph, Multi-agent orchestration, Tool calling, RAG, MCP, Prompt engineering, Human-in-the-loop. Models and data: QLoRA fine-tuning, PyTorch, TensorFlow, OpenCLIP, Embeddings, Vector search, Pinecone, PostgreSQL, MongoDB, Redis. Evaluation: Braintrust, Agent evaluation, Regression datasets, Structured tracing, Guardrails, Sentry, Datadog. Backend: Python, FastAPI, Pydantic v2, SQLAlchemy, Node.js, Express, REST APIs, WebSockets. Frontend: TypeScript, JavaScript, React, Next.js, Tailwind CSS. Cloud and delivery: AWS, Google Cloud, Azure, Docker, Kubernetes, Nginx, GitHub Actions, Pytest."></picture></a>
+<a href="https://www.linkedin.com/in/deepeshkatudia"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/experience-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/experience.svg" width="100%" align="top" alt="Experience. Superstars, Software Developer, Aug 2025 – May 2026, 36% smaller payloads. Y STEM and Chess Inc., Full-Stack Developer, May 2025 – Aug 2025, 12% lower latency. K-Lon Tekno Polymers, Full-Stack Software Developer, Jan 2023 – Jun 2024, 48% less lookup time."></picture></a>
+<a href="https://github.com/Deepesh-Katudia/truefeed-frontend"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/truefeed-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/truefeed.svg" width="100%" align="top" alt="TrueFeed: Full-stack AI fact-checking social platform. A dual-AI credibility pipeline scores every post 0 to 100 at creation time without blocking the post API. Stack: Next.js 15, Express v5, MongoDB/GridFS, Redis, Gemini + OpenAI."></picture></a>
+<a href="https://github.com/Deepesh-Katudia/truefeed-frontend"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left.svg" width="6%" align="top" alt=""></picture></a><a href="https://github.com/Deepesh-Katudia/truefeed-frontend"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-frontend-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-frontend-1.svg" width="24%" align="top" alt="Frontend"></picture></a><a href="https://github.com/Deepesh-Katudia/truefeed_backend"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-backend-2-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-backend-2.svg" width="24%" align="top" alt="Backend"></picture></a><a href="https://github.com/Deepesh-Katudia/truefeed_backend"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-2-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-2.svg" width="46%" align="top" alt=""></picture></a>
+<a href="https://github.com/Deepesh-Katudia/TrueSight"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/truesight-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/truesight.svg" width="100%" align="top" alt="TrueSight: Hybrid image authenticity platform blending perceptual hashing (pHash) with OpenCLIP ViT-B-32 embeddings into a five-tier verdict engine. Stack: FastAPI, React/Vite, OpenCLIP, SQLite, deployed on Vercel + Render."></picture></a>
+<a href="https://github.com/Deepesh-Katudia/TrueSight"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left.svg" width="6%" align="top" alt=""></picture></a><a href="https://github.com/Deepesh-Katudia/TrueSight"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1.svg" width="24%" align="top" alt="View code"></picture></a><a href="https://github.com/Deepesh-Katudia/TrueSight"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1.svg" width="70%" align="top" alt=""></picture></a>
+<a href="https://github.com/Deepesh-Katudia/mcp-atlas"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/mcp-atlas-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/mcp-atlas.svg" width="100%" align="top" alt="MCP Atlas: Real-time observability proxy for multi-MCP AI agent systems. Intercepts tool calls, reconstructs distributed traces, detects anomalies, and streams a live dashboard. Stack: Node.js, Express, Socket.IO, React 19, Cytoscape.js, Zod."></picture></a>
+<a href="https://github.com/Deepesh-Katudia/mcp-atlas"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left.svg" width="6%" align="top" alt=""></picture></a><a href="https://github.com/Deepesh-Katudia/mcp-atlas"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1.svg" width="24%" align="top" alt="View code"></picture></a><a href="https://github.com/Deepesh-Katudia/mcp-atlas"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1.svg" width="70%" align="top" alt=""></picture></a>
+<a href="https://github.com/Deepesh-Katudia/Self_Improving_Agent_Hackathon"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/voiceops-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/voiceops.svg" width="100%" align="top" alt="VoiceOps: Five-agent Python system for autonomous incident remediation: ingests Datadog logs, speaks summaries via ElevenLabs TTS, patches code with Gemini, and logs eval scores to Braintrust. Stack: Python, Google Gemini, ElevenLabs, Datadog, Braintrust, Streamlit."></picture></a>
+<a href="https://github.com/Deepesh-Katudia/Self_Improving_Agent_Hackathon"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left.svg" width="6%" align="top" alt=""></picture></a><a href="https://github.com/Deepesh-Katudia/Self_Improving_Agent_Hackathon"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1.svg" width="24%" align="top" alt="View code"></picture></a><a href="https://github.com/Deepesh-Katudia/Self_Improving_Agent_Hackathon"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1.svg" width="70%" align="top" alt=""></picture></a>
+<a href="https://github.com/Deepesh-Katudia/Indian_currency_detection---Text_Detection"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/sightscan-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/sightscan.svg" width="100%" align="top" alt="SightScan (IEEE Published): Offline-first Android assistive app running three on-device TFLite models to give visually impaired users real-time, audio-based environmental awareness. Stack: Python, TensorFlow Lite, CNN, OCR, TTS, Android."></picture></a>
+<a href="https://github.com/Deepesh-Katudia/Indian_currency_detection---Text_Detection"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-left.svg" width="6%" align="top" alt=""></picture></a><a href="https://github.com/Deepesh-Katudia/Indian_currency_detection---Text_Detection"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/button-view-code-1.svg" width="24%" align="top" alt="View code"></picture></a><a href="https://github.com/Deepesh-Katudia/Indian_currency_detection---Text_Detection"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/blank-right-1.svg" width="70%" align="top" alt=""></picture></a>
+<a href="https://github.com/Deepesh-Katudia/CodeMentor_AI"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/codementor-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/codementor.svg" width="100%" align="top" alt="CodeMentor AI: AI coding mentor with integrated terminal"></picture></a>
+<a href="https://github.com/Deepesh-Katudia/Online-Job-Platform"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/jobs-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/jobs.svg" width="100%" align="top" alt="Online Job Platform: role-based Next.js marketplace"></picture></a>
+<a href="https://github.com/Deepesh-Katudia/MDBC-"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/mdbc-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/mdbc.svg" width="100%" align="top" alt="MDBC Transform: offline React Native MT103/NACHA to ISO 20022 converter"></picture></a>
+<a href="https://github.com/Deepesh-Katudia/Memory-Palace"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/memory-palace-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/memory-palace.svg" width="100%" align="top" alt="Memory Palace: Gemini-powered CLI flashcard and quiz generator"></picture></a>
+<a href="https://ieeexplore.ieee.org/document/10575084/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/paper-sightscan-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/paper-sightscan.svg" width="100%" align="top" alt="A Techno-Cognitive Exploration: The Machination of SIGHTSCAN, IEEE ICAAIC 2024"></picture></a>
+<a href="https://ieeexplore.ieee.org/abstract/document/10331759"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/paper-cogniposeai-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/paper-cogniposeai.svg" width="100%" align="top" alt="CogniPoseAI: A Futuristic AI-Enhanced Personal Trainer, IEEE ICSSAS 2023"></picture></a>
+<a href="https://github.com/Deepesh-Katudia?tab=repositories"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/activity-phone.svg"><img src="https://raw.githubusercontent.com/Deepesh-Katudia/Deepesh-Katudia/main/assets/activity.svg" width="100%" align="top" alt="GitHub activity"></picture></a>
+<a href="https://github.com/Deepesh-Katudia?tab=repositories"><picture><source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com?user=Deepesh-Katudia&amp;background=0,EDEDE9,EDEDE9,E3D5CA&amp;border=EDEDE9&amp;border_radius=0&amp;stroke=C8B5A8&amp;ring=4A6E4A&amp;fire=7A3A3A&amp;currStreakNum=1C1917&amp;sideNums=1C1917&amp;currStreakLabel=7A5C45&amp;sideLabels=3A3330&amp;dates=6B5C54"><img src="https://streak-stats.demolab.com?user=Deepesh-Katudia&amp;background=0,EDEDE9,EDEDE9,E3D5CA&amp;border=EDEDE9&amp;border_radius=0&amp;stroke=C8B5A8&amp;ring=4A6E4A&amp;fire=7A3A3A&amp;currStreakNum=1C1917&amp;sideNums=1C1917&amp;currStreakLabel=7A5C45&amp;sideLabels=3A3330&amp;dates=6B5C54&amp;card_width=846" width="100%" align="top" alt="GitHub contribution streak"></picture></a>
 </p>
 
-<p align="center">
-  Python · TypeScript · JavaScript · React · Next.js · Node.js · FastAPI · PostgreSQL · AWS
+<details>
+<summary>Read this page as text</summary>
+
+**AI Engineer** shipping production LLM systems in Python: RAG, multi-agent workflows, fine-tuning, and evaluation that measures accuracy, latency and cost.
+
+[Email](mailto:deepeshkatudia6201@gmail.com) · [LinkedIn](https://www.linkedin.com/in/deepeshkatudia) · [Portfolio](https://portfolio-website-three-kappa-36.vercel.app/)
+
+### Featured projects
+
+**DevSentinel** ([view code](https://github.com/Deepesh-Katudia/DevSentinel)): An AI-powered developer reliability platform that reviews pull requests before they ship and triages incidents after they do.
+
+- **Before merge:** GitHub App webhooks trigger a Claude review that returns a 0–100 score, a summary and line-level comments on the pull request.
+- **After release:** Sentry alerts open a real-time incident room with root cause, affected files and a P1–P4 severity.
+- **Human in the loop:** low-confidence or high-severity findings go to a person, while validated results continue automatically.
+- **Stack:** FastAPI, Claude API, PostgreSQL, Redis pub/sub, WebSockets, Next.js, Supabase Auth, Stripe
+
+**ProxyLens** ([view code](https://github.com/Deepesh-Katudia/ProxyLens), [live demo](https://proxylens-web-elb4bxee6q-uk.a.run.app)): An AI proxy-voting analyst for Indian shareholder meetings. It reads a notice, checks every resolution against SEBI LODR and the Companies Act 2013, and recommends a vote with cited clauses.
+
+- **Fine-tuning:** QLoRA took Qwen2.5-3B from 48.8% to 89.8% macro-F1 at classifying resolutions, on 184 items from companies it never saw in training. Reference labels were drafted by an independent model.
+- **RAG:** regulation text chunked by legal unit and stored in MongoDB Atlas Vector Search, with a recall@6 of 1.00 on the project's retrieval tests.
+- **Guardrails in code:** every citation must quote a retrieved clause word for word, and a failed legal check rules out a FOR vote.
+- **Stack:** FastAPI, LangGraph, MongoDB Atlas, BGE embeddings, llama.cpp, React, Docker, Cloud Run
+
+### About
+
+- Founder of DevSentinel, and most recently Software Developer at Superstars (Aug 2025 to May 2026)
+- MS in Computer Science, Pace University (Sep 2024 to May 2026, GPA 3.7)
+- AWS Certified Cloud Practitioner (CLF-C02), with two IEEE-published research papers
+- I work spec-first with Claude Code and Cursor
+- I talk to my code like it can hear me, and sometimes, it actually listens
+
+### Tech stack
+
+- **AI and agents:** Claude, OpenAI, Gemini, LangGraph, Multi-agent orchestration, Tool calling, RAG, MCP, Prompt engineering, Human-in-the-loop
+- **Models and data:** QLoRA fine-tuning, PyTorch, TensorFlow, OpenCLIP, Embeddings, Vector search, Pinecone, PostgreSQL, MongoDB, Redis
+- **Evaluation:** Braintrust, Agent evaluation, Regression datasets, Structured tracing, Guardrails, Sentry, Datadog
+- **Backend:** Python, FastAPI, Pydantic v2, SQLAlchemy, Node.js, Express, REST APIs, WebSockets
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS
+- **Cloud and delivery:** AWS, Google Cloud, Azure, Docker, Kubernetes, Nginx, GitHub Actions, Pytest
+
+### Experience
+
+**Superstars, Software Developer**, New York, NY, Aug 2025 – May 2026
+
+- Built a reusable search and data integration layer across People, Media, Jobs, and All, centralizing query, filters, result counts, ranking, and pagination state.
+- Replaced a 10,000-row data fetch with 50-row server-side pagination, cutting payload size by 36% and improving response time by 13%.
+
+**Y STEM and Chess Inc., Full-Stack Developer**, New York, NY, May 2025 – Aug 2025
+
+- Engineered a real-time pipeline across React, Node.js, Socket.IO, MongoDB, and Stockfish, reconciling REST writes and engine events against one authoritative game state and reducing latency by 12%.
+- Consolidated five services behind Nginx on Azure VMs, securing internal APIs and documenting deployment.
+
+**K-Lon Tekno Polymers, Full-Stack Software Developer**, Mumbai, India, Jan 2023 – Jun 2024
+
+- Built a RAG pipeline over 50–100 technical PDFs using Tesseract OCR, OpenAI embeddings, Pinecone hybrid retrieval, GPT-4, and FastAPI tool calls, reducing lookup time by 48% and support queries by 36%.
+
+### Other projects
+
+- **TrueFeed** ([frontend](https://github.com/Deepesh-Katudia/truefeed-frontend), [backend](https://github.com/Deepesh-Katudia/truefeed_backend)): Full-stack AI fact-checking social platform. A dual-AI credibility pipeline scores every post 0 to 100 at creation time without blocking the post API. Stack: Next.js 15, Express v5, MongoDB/GridFS, Redis, Gemini + OpenAI
+- **TrueSight** ([view code](https://github.com/Deepesh-Katudia/TrueSight)): Hybrid image authenticity platform blending perceptual hashing (pHash) with OpenCLIP ViT-B-32 embeddings into a five-tier verdict engine. Stack: FastAPI, React/Vite, OpenCLIP, SQLite, deployed on Vercel + Render
+- **MCP Atlas** ([view code](https://github.com/Deepesh-Katudia/mcp-atlas)): Real-time observability proxy for multi-MCP AI agent systems. Intercepts tool calls, reconstructs distributed traces, detects anomalies, and streams a live dashboard. Stack: Node.js, Express, Socket.IO, React 19, Cytoscape.js, Zod
+- **VoiceOps** ([view code](https://github.com/Deepesh-Katudia/Self_Improving_Agent_Hackathon)): Five-agent Python system for autonomous incident remediation: ingests Datadog logs, speaks summaries via ElevenLabs TTS, patches code with Gemini, and logs eval scores to Braintrust. Stack: Python, Google Gemini, ElevenLabs, Datadog, Braintrust, Streamlit
+- **SightScan (IEEE Published)** ([view code](https://github.com/Deepesh-Katudia/Indian_currency_detection---Text_Detection)): Offline-first Android assistive app running three on-device TFLite models to give visually impaired users real-time, audio-based environmental awareness. Stack: Python, TensorFlow Lite, CNN, OCR, TTS, Android
+- **[CodeMentor AI](https://github.com/Deepesh-Katudia/CodeMentor_AI)**: AI coding mentor with integrated terminal
+- **[Online Job Platform](https://github.com/Deepesh-Katudia/Online-Job-Platform)**: role-based Next.js marketplace
+- **[MDBC Transform](https://github.com/Deepesh-Katudia/MDBC-)**: offline React Native MT103/NACHA to ISO 20022 converter
+- **[Memory Palace](https://github.com/Deepesh-Katudia/Memory-Palace)**: Gemini-powered CLI flashcard and quiz generator
+
+### Publications
+
+- [A Techno-Cognitive Exploration: The Machination of SIGHTSCAN](https://ieeexplore.ieee.org/document/10575084/), IEEE ICAAIC 2024
+- [CogniPoseAI: A Futuristic AI-Enhanced Personal Trainer](https://ieeexplore.ieee.org/abstract/document/10331759), IEEE ICSSAS 2023
+
+</details>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Deepesh-Katudia&amp;style=flat-square&amp;color=7a5c45" alt="Profile views">
 </p>
-
-<p align="center">
-  <a href="mailto:deepeshkatudia6201@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/deepeshkatudia">LinkedIn</a> •
-  <a href="https://portfolio-website-three-kappa-36.vercel.app/">Portfolio</a> •
-  <a href="https://github.com/Deepesh-Katudia">GitHub</a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Deepesh-Katudia&style=flat-square" alt="profile views"/>
-</p>
-
----
-
-## 🚀 About Me
-
-- 🎓 MS in Computer Science, Pace University (Graduated May 2026)
-- 💼 Most recent role: **Software Developer Intern @ Superstars** (Aug 2025 to Dec 2025)
-- 🤖 I build full-stack systems with AI at the core: LLM pipelines, multi-agent workflows, and vector search, not just API calls wrapped in a thin UI
-- ☁️ Comfortable across the stack: Python and Node backends, React and Angular frontends, cloud-native deployment on AWS and Azure
-- 📜 AWS Certified Cloud Practitioner · Two IEEE-published research papers
-- 💬 Ask me about **LLM integration, FastAPI, Next.js, real-time systems, and scalable API design**
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-`Python` `TypeScript` `JavaScript` `Java` `C/C++` `SQL`
-
-### Frontend
-`React` `Next.js` `Angular` `Tailwind CSS` `HTML5` `CSS3`
-
-### Backend & APIs
-`FastAPI` `Node.js` `Express` `Spring Boot` `REST API Design` `WebSockets`
-
-### AI & LLM
-`Claude` `OpenAI API` `Google Gemini` `OpenCLIP` `Prompt Engineering` `Embeddings & Vector Search`
-
-### Databases & ORM
-`PostgreSQL` `MongoDB` `MySQL` `Redis` `Prisma ORM`
-
-### Cloud & DevOps
-`AWS (EC2 · S3 · RDS · Lambda)` `Azure` `Docker` `Kubernetes` `Nginx` `CI/CD`
-
-### Tools
-`Git/GitHub` `Claude Code` `Cursor` `VS Code` `Postman` `Figma` `Linux (Shell)`
-
----
-
-## 📌 Featured Projects
-
-### 🔹 DevSentinel
-Claude Sonnet-integrated PR review and incident triage SaaS platform.
-- Stack: **FastAPI**, **Claude API**, GitHub App webhooks, Redis pub/sub, WebSockets, Supabase Auth, Stripe
-- Repo: https://github.com/Deepesh-Katudia/DevSentinel
-
-### 🔹 TrueFeed
-Full-stack AI fact-checking social platform. A dual-AI credibility pipeline scores every post 0 to 100 at creation time without blocking the post API.
-- Stack: **Next.js 15**, **Express v5**, **MongoDB/GridFS**, **Redis**, **Gemini + OpenAI**
-- Frontend: https://github.com/Deepesh-Katudia/truefeed-frontend
-- Backend: https://github.com/Deepesh-Katudia/truefeed_backend
-
-### 🔹 TrueSight
-Hybrid image authenticity platform blending perceptual hashing (pHash) with OpenCLIP ViT-B-32 embeddings into a five-tier verdict engine.
-- Stack: **FastAPI**, **React/Vite**, **OpenCLIP**, SQLite, deployed on Vercel + Render
-- Repo: https://github.com/Deepesh-Katudia/TrueSight
-
-### 🔹 MCP Atlas
-Real-time observability proxy for multi-MCP AI agent systems. Intercepts tool calls, reconstructs distributed traces, detects anomalies, and streams a live dashboard.
-- Stack: **Node.js**, **Express**, **Socket.IO**, **React 19**, Cytoscape.js, Zod
-- Repo: https://github.com/Deepesh-Katudia/mcp-atlas
-
-### 🔹 VoiceOps
-Five-agent Python system for autonomous incident remediation: ingests Datadog logs, speaks summaries via ElevenLabs TTS, patches code with Gemini, and logs eval scores to Braintrust.
-- Stack: **Python**, **Google Gemini**, **ElevenLabs**, **Datadog**, Braintrust, Streamlit
-- Repo: https://github.com/Deepesh-Katudia/Self_Improving_Agent_Hackathon
-
-### 🔹 SighScan (IEEE Published)
-Offline-first Android assistive app running three on-device TFLite models to give visually impaired users real-time, audio-based environmental awareness.
-- Stack: **Python**, **TensorFlow Lite**, **CNN**, OCR, TTS, Android
-- Repo: https://github.com/Deepesh-Katudia/Indian_currency_detection---Text_Detection
-
-### More Projects
-- **CodeMentor AI** (AI coding mentor with integrated terminal): https://github.com/Deepesh-Katudia/CodeMentor_AI
-- **Online Job Platform** (role-based Next.js marketplace): https://github.com/Deepesh-Katudia/Online-Job-Platform
-- **MDBC Transform** (offline React Native MT103/NACHA to ISO 20022 converter): https://github.com/Deepesh-Katudia/MDBC-
-- **Memory Palace** (Gemini-powered CLI flashcard and quiz generator): https://github.com/Deepesh-Katudia/Memory-Palace
-
-> 💡 Tip: Pin DevSentinel, TrueFeed, and TrueSight on your profile (Profile → Customize your pins).
-
----
-
-## 🧪 Experience Highlights
-
-**Superstars — Software Developer Intern (Aug 2025 to Dec 2025)**
-- Built a tab-based Angular search experience across People, Media, Jobs, and All, wiring each tab to its own backend endpoint.
-- Led a Network Discover performance fix with server-side pagination and IntersectionObserver infinite scroll, cutting initial load time by over 50% and reducing payload size by 36%.
-
-**Y STEM & Chess Inc. — Full-Stack Developer Intern (May 2025 to Aug 2025)**
-- Built real-time chess gameplay UI in **React** backed by **Node/Express + MongoDB** and Socket.IO.
-- Migrated production routing from Apache to **Nginx** with reverse proxy and custom domain on **Azure VMs**.
-
-**K-Lon Tekno Polymers — Full-Stack Developer (Jun 2023 to Jun 2024)**
-- Built a web-based order tracking system and dashboard with **RESTful APIs** and **PostgreSQL**, reducing support queries by 33%.
-- Containerized the application with **Docker** to standardize deployment.
-
----
-
-## 📚 Publications
-- **A Techno-Cognitive Exploration: The Machination of SIGHTSCAN** — IEEE ICAAIC 2024
-  https://ieeexplore.ieee.org/document/10575084/
-- **CogniPoseAI: A Futuristic AI-Enhanced Personal Trainer** — ICSSAS 2023
-  https://ieeexplore.ieee.org/abstract/document/10331759
-
----
-
-## 💬 Ask Me About
-**LLM integration, FastAPI, Next.js, React, Node.js, real-time systems, vector search, AWS, and scalable full-stack architecture**
-
----
-
-## ⚡ Fun Fact
-I talk to my code like it can hear me, and sometimes, it actually listens! 👨‍💻
-
----
-
-## 📈 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Deepesh-Katudia&show_icons=true&hide_title=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepesh-Katudia&layout=compact" height="150" />
-</p>
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=Deepesh-Katudia" height="150" />
-</p>
-
----
-
-## 🤝 Connect
-- ✉️ **deepeshkatudia6201@gmail.com**
-- 🔗 **LinkedIn:** https://www.linkedin.com/in/deepeshkatudia
-- 🌐 **Portfolio:** https://portfolio-website-three-kappa-36.vercel.app/

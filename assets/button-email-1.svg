@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="78" viewBox="0 0 288 78" preserveAspectRatio="none" role="img" aria-label="Email">
+<title>Email</title>
+<defs><linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="-72" x2="1128" y1="0" y2="0"><stop offset=".48" stop-color="#edede9"/><stop offset="1" stop-color="#e3d5ca"/></linearGradient><path id="b45" d="M150 0V1490H1118V1265H417V863H1066V641H417V225H1122V0Z"/><path id="b61" d="M450 -23Q344 -23 259 16Q174 54 125 129Q76 204 76 314Q76 409 112 471Q147 533 208 570Q268 607 344 626Q420 645 502 653Q599 664 660 672Q721 680 750 698Q778 716 778 754V759Q778 814 756 852Q734 891 690 912Q647 932 583 932Q518 932 470 912Q423 892 393 860Q363 828 349 791L108 840Q141 939 210 1004Q279 1068 374 1100Q470 1132 582 1132Q661 1132 742 1114Q822 1095 889 1051Q956 1007 997 933Q1038 859 1038 747V0H789V154H779Q754 107 710 66Q667 26 602 2Q538 -23 450 -23ZM517 170Q598 170 656 202Q715 234 748 286Q780 339 780 401V533Q767 523 736 514Q706 505 668 498Q631 491 594 486Q558 481 533 478Q475 470 428 452Q381 434 354 402Q328 369 328 317Q328 269 352 236Q377 204 420 187Q462 170 517 170Z"/><path id="b69" d="M138 0V1118H398V0ZM268 1276Q206 1276 162 1318Q117 1360 117 1418Q117 1478 162 1520Q206 1561 268 1561Q331 1561 376 1520Q420 1478 420 1419Q420 1360 376 1318Q331 1276 268 1276Z"/><path id="b6c" d="M398 1490V0H138V1490Z"/><path id="b6d" d="M138 0V1118H382L392 849H373Q397 949 448 1012Q498 1075 566 1106Q633 1136 707 1136Q828 1136 902 1060Q977 984 1008 836H977Q1000 936 1056 1002Q1111 1069 1188 1102Q1264 1136 1351 1136Q1452 1136 1532 1092Q1612 1048 1659 964Q1706 879 1706 754V0H1446V714Q1446 818 1389 866Q1332 914 1252 914Q1190 914 1144 887Q1098 860 1074 812Q1049 765 1049 702V0H795V726Q795 811 742 862Q689 914 606 914Q549 914 502 888Q454 862 426 811Q398 760 398 685V0Z"/></defs>
+<style>.line,.glint{fill:none;stroke-linejoin:round}.glint{opacity:0}.ring{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+.ring{animation:ring 3.5s ease-out infinite}.in{animation:enter .9s cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes show{from{opacity:0}}@keyframes enter{from{opacity:0;transform:translateY(14px)}}
+@keyframes ring{0%{opacity:.8;transform:scale(1)}60%,100%{opacity:0;transform:scale(4)}}}</style>
+<g>
+<rect width="288" height="78" fill="url(#paper)"/>
+<path d="M228 0V78" stroke="#c8b5a8" stroke-opacity=".36" fill="none"/>
+<rect x="1" y="8" width="272" height="50" rx="8" fill="#edede9" fill-opacity=".75" stroke="#7a5c45" stroke-opacity=".6" stroke-width="1.5"/>
+<g transform="translate(111.0 40.2) scale(0.00977 -0.00977)" fill="#1c1917"><use href="#b45" x="0"/><use href="#b6d" x="1240"/><use href="#b61" x="3084"/><use href="#b69" x="4260"/><use href="#b6c" x="4796"/></g>
+</g>
+</svg>

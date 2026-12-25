@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="104" viewBox="0 0 192 104" preserveAspectRatio="none" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<defs><linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="-432" x2="368" y1="0" y2="0"><stop offset=".48" stop-color="#edede9"/><stop offset="1" stop-color="#e3d5ca"/></linearGradient><path id="b50" d="M150 0V1490H707Q878 1490 995 1426Q1112 1362 1172 1250Q1232 1139 1232 997Q1232 854 1172 743Q1111 632 993 568Q875 504 703 504H334V724H668Q769 724 834 759Q898 794 928 856Q959 918 959 997Q959 1076 928 1137Q898 1198 833 1232Q768 1266 666 1266H417V0Z"/><path id="b66" d="M726 1118V914H20V1118ZM225 0V1225Q225 1337 272 1411Q318 1485 398 1522Q477 1560 572 1560Q641 1560 694 1549Q747 1538 772 1529L719 1327Q702 1332 678 1338Q653 1343 620 1343Q547 1343 516 1307Q484 1271 484 1205V0Z"/><path id="b69" d="M138 0V1118H398V0ZM268 1276Q206 1276 162 1318Q117 1360 117 1418Q117 1478 162 1520Q206 1561 268 1561Q331 1561 376 1520Q420 1478 420 1419Q420 1360 376 1318Q331 1276 268 1276Z"/><path id="b6c" d="M398 1490V0H138V1490Z"/><path id="b6f" d="M623 -23Q460 -23 340 50Q220 122 154 252Q89 381 89 553Q89 727 154 858Q220 988 340 1060Q460 1132 623 1132Q787 1132 907 1060Q1027 988 1092 858Q1158 727 1158 553Q1158 381 1092 252Q1027 122 907 50Q787 -23 623 -23ZM623 188Q714 188 774 237Q835 286 864 369Q894 452 894 554Q894 657 864 740Q835 823 774 872Q714 921 623 921Q532 921 472 872Q413 823 384 740Q354 658 354 554Q354 452 384 369Q413 286 472 237Q532 188 623 188Z"/><path id="b72" d="M138 0V1118H390V931H402Q432 1028 507 1080Q582 1133 678 1133Q700 1133 727 1131Q754 1129 773 1126V887Q757 892 721 896Q685 900 650 900Q578 900 520 869Q463 838 430 784Q398 729 398 658V0Z"/><path id="b74" d="M655 1118V914H20V1118ZM179 1384H439V315Q439 254 465 226Q491 197 550 197Q568 197 598 202Q627 206 645 210L686 9Q643 -4 598 -10Q553 -15 512 -15Q351 -15 265 65Q179 145 179 293Z"/></defs>
+<style>.line,.glint{fill:none;stroke-linejoin:round}.glint{opacity:0}.ring{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+.ring{animation:ring 3.5s ease-out infinite}.in{animation:enter .9s cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes show{from{opacity:0}}@keyframes enter{from{opacity:0;transform:translateY(14px)}}
+@keyframes ring{0%{opacity:.8;transform:scale(1)}60%,100%{opacity:0;transform:scale(4)}}}</style>
+<g>
+<rect width="192" height="104" fill="url(#paper)"/>
+<path d="M168 0V104" stroke="#c8b5a8" stroke-opacity=".36" fill="none"/>
+<rect x="1" y="8" width="178" height="74" rx="12" fill="#edede9" fill-opacity=".75" stroke="#7a5c45" stroke-opacity=".6" stroke-width="1.5"/>
+<g transform="translate(28.6 55.8) scale(0.01465 -0.01465)" fill="#1c1917"><use href="#b50" x="0"/><use href="#b6f" x="1306"/><use href="#b72" x="2553"/><use href="#b74" x="3403"/><use href="#b66" x="4065"/><use href="#b6f" x="4812"/><use href="#b6c" x="6059"/><use href="#b69" x="6595"/><use href="#b6f" x="7131"/></g>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="104" viewBox="0 0 368 104" preserveAspectRatio="none" role="img" aria-label="">
+<title></title>
+<defs><linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="-432" x2="368" y1="0" y2="0"><stop offset=".48" stop-color="#edede9"/><stop offset="1" stop-color="#e3d5ca"/></linearGradient></defs>
+<style>.line,.glint{fill:none;stroke-linejoin:round}.glint{opacity:0}.ring{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+.ring{animation:ring 3.5s ease-out infinite}.in{animation:enter .9s cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes show{from{opacity:0}}@keyframes enter{from{opacity:0;transform:translateY(14px)}}
+@keyframes ring{0%{opacity:.8;transform:scale(1)}60%,100%{opacity:0;transform:scale(4)}}}</style>
+<g>
+<rect width="368" height="104" fill="url(#paper)"/>
+<path d="M168 0V104" stroke="#c8b5a8" stroke-opacity=".36" fill="none"/>
+</g>
+</svg>
